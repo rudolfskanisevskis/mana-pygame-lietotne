@@ -1,1 +1,1 @@
-# mana-pygame-lietotne
+rūdolfs kanišveskis 10 c  sākums manam projektam
